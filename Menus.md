@@ -8,6 +8,7 @@ The entries of the root menu. Several can be turned off in the [settings](Settin
 | **My List** | The shows you added to your list (context menu: *Add to my watchlist* / *Remove from my watchlist*; *Add to library* when the export is on). Your list is kept apart from the catalog, so it survives a catalog reset. |
 | **Continue Watching** | The episodes you stopped in the middle, with a progress bar. Kodi then offers *Resume from* and *Play from beginning*. |
 | **My View History** | What you played, the last viewed first. A played episode is flagged as watched in every list. The context menu has *Remove from view history* and *Go to the show*. |
+| **Home** (and the other sections of the website) | The rails of the website, for your country, such as **Live Channels**: pick a channel to watch it live. A channel isn't added to your view history and has no resume point. Some channels depend on your subscription. |
 | **By Category** | The shows of the website by genre, and the sections of the website. |
 
 ## Seasons
