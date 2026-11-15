@@ -1,0 +1,38 @@
+# Settings
+
+Defaults in brackets. The settings are in two pages, *General* and *Advanced*.
+
+## General
+**Authentication / Credentials**
+- *Login with* [TFC.tv]: TFC.tv or Facebook. *Email Address* and *Password* of your iWantTFC account.
+
+**Menu settings**
+- *Display iWantTFC's website sections* [on], *Display my iWantTFC List* [on], *Display my view history* [on], *Display continue watching* [on], *Display Account menu* [on].
+- *Episodes per page* [16].
+
+**Parental Control**
+- *Parental advisory alert* [on]: a warning before an episode flagged for parental advice.
+- *Enable parental control* [off] with a *Parental code* [1234]: asks the code before such an episode. Change the default code.
+
+**Export to Library**
+- *Enable context menu* [off]: adds *Add to library* to the shows, to export them as `.strm` and `.nfo` files for the Kodi library.
+- *Export path*, *Last nb episodes to export* [8], *Automatic update* [off], *Check schedule (minutes)* [60] (restart Kodi after a change).
+
+## Advanced
+**Requests**: *HTTP request time out* [20 s], *Enable cache* [on], *Cache timeout* [240 min], *Display Tools* [off] (shows the Tools menu, see [Menus](Menus)).
+
+**Playback**: *Offer the next episode at the end* [on] (needs Up Next).
+
+**Trakt**: *Scrobble what I watch to Trakt* [off], optional *client id* / *client secret* of your own application, *Connect to Trakt*, *Disconnect from Trakt*. See [Trakt](Trakt).
+
+**Video quality**: *Stream selection* [inputstream.adaptive settings] and *Maximum resolution* [auto]. See [Playback troubleshooting](Playback-troubleshooting).
+
+**Catalog**: *Look for new shows and new episodes of my list every* [24 hours, 0 = never] and *Notify the new episodes* [on]. See [Catalog](Catalog).
+
+**Streaming Proxy**: host, port and the check address of the optional local proxy. Leave the defaults.
+
+**Facebook Login**: *FB App ID* and *FB Client Token*, only for the Facebook login.
+
+**Fingerprint ID**: *Generate new fingerprint ID* creates a new identifier of your installation for the website.
+
+**Debug**: *Enable debug mode* [off] and *Debug level* [ERROR]. Raise it to INFO or DEBUG to report a bug, and set it back afterwards (the log can contain request details: do not post it without reading it).

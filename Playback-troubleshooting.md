@@ -1,0 +1,19 @@
+# Playback troubleshooting
+
+## Requirements
+The videos are protected by **Widevine** and played with `inputstream.adaptive`.
+- Playback is tested with **Kodi 21 (Omega)** and the current Widevine CDM.
+- Kodi 20.1 crashes with the current CDM, and an older CDM (4.10.2934.0) is refused by the license server (`ACCESS_DENIED`, *License update not successful (no keys)* in the log). Update Kodi and the CDM (through InputStream Helper, which the add-on asks to install).
+
+## A video does not start, or keeps loading
+- Check your Internet connection (a slow or unreachable network keeps the player on *loading* until the license request times out).
+- Check that your subscription is active and that you are signed in (*General* settings). *Tools* > *Clean cookies files* starts a new session.
+- If you use the optional streaming proxy (*Advanced*) and see *The streaming proxy is not active*, restart Kodi.
+
+## Video quality
+In the *Advanced* settings, **Video quality**:
+- **Stream selection**: *Use the settings of inputstream.adaptive* (default), *Ask the quality when playback starts*, or *Choose in the player* (the stream selection of the player).
+- **Maximum resolution**: auto, 480p, 720p, 1080p, 2K or 4K. It limits the protected streams too.
+
+## Reporting a bug
+Open an [issue](https://github.com/cmik/plugin.video.tfctv/issues) with your device and platform, the add-on version, how to reproduce it, and the lines of `kodi.log` (turn on *Debug mode* in the *Advanced* settings, level INFO or more, then reproduce). The Kodi Logfile Uploader add-on helps share the log. **Check the log before posting it: remove your email address or any token.**
