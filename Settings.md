@@ -21,6 +21,8 @@ Defaults in brackets. The settings are in two pages, *General* and *Advanced*.
 ## Advanced
 **Requests**: *HTTP request time out* [20 s], *Enable cache* [on], *Cache timeout* [240 min], *Display Tools* [off] (shows the Tools menu, see [Menus](Menus)).
 
+**Location** (3.7): *Detect my country at each start* [on] and *Country code to use instead* [empty]. See [Catalog](Catalog#your-country).
+
 **Playback**: *Offer the next episode at the end* [on] (needs Up Next).
 
 **Trakt**: *Scrobble what I watch to Trakt* [off], optional *client id* / *client secret* of your own application, *Connect to Trakt*, *Disconnect from Trakt*. See [Trakt](Trakt).

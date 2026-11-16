@@ -9,6 +9,12 @@ A ready-made catalog (the *catalog seed*, published as a GitHub release of the r
 ## Your country
 What the website lists depends on your **country**: the rails, and for instance the live channels, are not the same in France, in the United States or in the Philippines. The add-on reads your country from the website's geo location service and sends it with its requests, as the website does. If the service can't be reached from your network, the add-on falls back on the default list (the Philippines) and retries later: some channels or sections may then be refused in other countries.
 
+Since 3.7 the country is detected again **each time Kodi starts** (a VPN or a trip is taken into account; the add-on tries 3 times, now, after 1 and after 3 minutes). To turn this off, or to choose the country yourself, go to *Settings > Advanced > Location*:
+- *Detect my country at each start* [on]: when off, the country kept is not refreshed.
+- *Country code to use instead* [empty]: a code of two letters (`FR`, `PH`, `US`...). It always wins over the detected country, and it is also the way to get the right catalog when the geo location service refuses your network. An invalid code is ignored (see the log).
+
+After changing a VPN while Kodi is running, restart Kodi or set the country by hand.
+
 ## Staying up to date
 The add-on looks on a schedule for **new shows** (from the collections of the website) and for **new episodes of the shows of My List**. By default it looks every 24 hours (setting *Look for new shows and new episodes of my list every*, `0` = never) and notifies the new episodes (*Notify the new episodes*). The first look comes a few minutes after Kodi starts, and never while something is playing. *Check for catalog updates* in the Tools menu refreshes the shows of the website collections on demand (and their episodes).
 
