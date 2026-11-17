@@ -4,7 +4,7 @@ The entries of the root menu. Several can be turned off in the [settings](Settin
 
 | Entry | What it shows |
 |---|---|
-| **Search** | Search the shows and movies of the catalog. |
+| **Search** | Search the shows and movies of the catalog. *Search the website (online)* (3.8) asks the iWantTFC website itself: it finds anything the website has, including live channels and live events, and adds the shows and movies your catalog was missing (a reload of the catalog does not always bring them). |
 | **My List** | The shows you added to your list (context menu: *Add to my watchlist* / *Remove from my watchlist*; *Add to library* when the export is on). Your list is kept apart from the catalog, so it survives a catalog reset. |
 | **Continue Watching** | The episodes you stopped in the middle, with a progress bar. Kodi then offers *Resume from* and *Play from beginning*. |
 | **My View History** | What you played, the last viewed first. A played episode is flagged as watched in every list. The context menu has *Remove from view history* and *Go to the show*. |
