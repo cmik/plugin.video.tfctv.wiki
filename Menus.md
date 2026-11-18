@@ -5,6 +5,7 @@ The entries of the root menu. Several can be turned off in the [settings](Settin
 | Entry | What it shows |
 |---|---|
 | **Search** | *Search the website (online)* (3.8, the first entry) asks the iWantTFC website itself: it finds anything the website has, including live channels, live events and specials, and adds the shows and movies your catalog was missing (a reload of the catalog does not always bring them). *Movies and shows* and *Episodes* search the catalog kept on your device. |
+| **Live TV** | (3.9, setting *Display Live TV (channels and live events)*) The live channels, then the live events, that the website offers in your country, found in the rails of its sections. Pick one to watch it live. Nothing is stored: the events come and go. Same rules as the channels of Home (no view history, no resume point). |
 | **Top Picks Near You!** | (3.8) The picks of the website for your country, in the website's order. |
 | **My List** | The shows you added to your list (context menu: *Add to my watchlist* / *Remove from my watchlist*; *Add to library* when the export is on). Your list is kept apart from the catalog, so it survives a catalog reset. It can follow your iWant watchlist, see *Synchronize My List with iWant* below. |
 | **Continue Watching** | The episodes you stopped in the middle, with a progress bar. Kodi then offers *Resume from* and *Play from beginning*. |
@@ -39,4 +40,4 @@ Your My List and the watchlist of your iWant account can follow each other. *Too
 
 Once a synchronization succeeded, what you add to or remove from My List in Kodi is sent to iWant too (setting *Keep the iWant watchlist up to date with My List*, [on]). Nothing is sent before that first synchronization. What you change on the website comes to Kodi at the next synchronization.
 
-Only shows, movies and documentaries are synchronized: iWant does not keep live channels or live events in its watchlist, and they are never added to or removed from it.
+Only shows, movies and documentaries are synchronized: iWant does not keep live channels or live events in its watchlist, and they are never added to or removed from it. iWant also refuses some titles (answer *invalid asset*, seen for GMA shows): a message tells you, the title stays in My List of Kodi only and is not sent again for 30 days.

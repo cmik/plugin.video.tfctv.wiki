@@ -11,7 +11,7 @@ The videos are protected by **Widevine** and played with `inputstream.adaptive`.
 - If you use the optional streaming proxy (*Advanced*) and see *The streaming proxy is not active*, restart Kodi.
 
 ## Live channels
-The live channels are in *Home* > *Live Channels* (3.7+). Which channels exist depends on your **country**, see [Catalog](Catalog#your-country).
+The live channels are in the *Live TV* entry of the main menu (3.9+, together with the live events), and in *Home* > *Live Channels* (3.7+). Which channels exist depends on your **country**, see [Catalog](Catalog#your-country).
 - A channel that is refused (HTTP 400, *Invalid asset id* in the log) is usually a channel of another country: check the country the add-on uses (`Device country code is ..` in the log) and, if it is wrong, set it in *Advanced* > *Location* (it can also be detected again by restarting Kodi).
 - If the country can't be detected from your network, the add-on falls back on the default list (the Philippines): set the country by hand in *Advanced* > *Location*.
 - Live channels are not added to My View History, nor resumed, nor sent to Trakt.
