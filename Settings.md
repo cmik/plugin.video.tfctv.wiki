@@ -7,7 +7,7 @@ Defaults in brackets. The settings are in two pages, *General* and *Advanced*.
 - *Login with* [TFC.tv]: TFC.tv or Facebook. *Email Address* and *Password* of your iWantTFC account.
 
 **Menu settings**
-- *Display iWantTFC's website sections* [on], *Display my iWantTFC List* [on], *Display my view history* [on], *Display continue watching* [on], *Display Account menu* [on].
+- *Display iWantTFC's website sections* [on], *Display my iWantTFC List* [on], *Display my view history* [on], *Keep the iWant watchlist up to date with My List* [on], *Display continue watching* [on], *Display Account menu* [on].
 - *Episodes per page* [16].
 
 **Parental Control**

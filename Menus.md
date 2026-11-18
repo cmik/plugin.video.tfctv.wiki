@@ -4,11 +4,12 @@ The entries of the root menu. Several can be turned off in the [settings](Settin
 
 | Entry | What it shows |
 |---|---|
-| **Search** | Search the shows and movies of the catalog. *Search the website (online)* (3.8) asks the iWantTFC website itself: it finds anything the website has, including live channels and live events, and adds the shows and movies your catalog was missing (a reload of the catalog does not always bring them). |
-| **My List** | The shows you added to your list (context menu: *Add to my watchlist* / *Remove from my watchlist*; *Add to library* when the export is on). Your list is kept apart from the catalog, so it survives a catalog reset. |
+| **Search** | *Search the website (online)* (3.8, the first entry) asks the iWantTFC website itself: it finds anything the website has, including live channels, live events and specials, and adds the shows and movies your catalog was missing (a reload of the catalog does not always bring them). *Movies and shows* and *Episodes* search the catalog kept on your device. |
+| **Top Picks Near You!** | (3.8) The picks of the website for your country, in the website's order. |
+| **My List** | The shows you added to your list (context menu: *Add to my watchlist* / *Remove from my watchlist*; *Add to library* when the export is on). Your list is kept apart from the catalog, so it survives a catalog reset. It can follow your iWant watchlist, see *Synchronize My List with iWant* below. |
 | **Continue Watching** | The episodes you stopped in the middle, with a progress bar. Kodi then offers *Resume from* and *Play from beginning*. |
-| **My View History** | What you played, the last viewed first. A played episode is flagged as watched in every list. The context menu has *Remove from view history* and *Go to the show*. |
-| **Home** (and the other sections of the website) | The rails of the website, for your country, such as **Live Channels**: pick a channel to watch it live. A channel isn't added to your view history and has no resume point. Some channels depend on your subscription. |
+| **My View History** | (3.8: under **My Account**, or in the root menu when My Account is hidden) What you played, the last viewed first. A played episode is flagged as watched in every list. The context menu has *Remove from view history* and *Go to the show*. |
+| **Home** (and the other sections of the website) | The rails of the website, for your country, such as **Live Channels** and **Live Streams** (live events): pick one to watch it live. A channel isn't added to your view history and has no resume point. Some channels depend on your subscription. |
 | **By Category** | The shows of the website by genre, and the sections of the website. |
 
 ## Seasons
@@ -22,6 +23,7 @@ Shown when *Display Tools* is on (*Advanced* settings):
 
 | Entry | Use |
 |---|---|
+| Synchronize My List with iWant | (3.8, when signed in) See below. |
 | Install the catalog (quick) | Downloads the ready-made catalog (see [Catalog](Catalog)). |
 | Check for catalog updates | Refreshes the shows of the website collections now, with their episodes. |
 | Reload Catalog Cache | Loads the catalog from the website again. |
@@ -29,3 +31,12 @@ Shown when *Display Tools* is on (*Advanced* settings):
 | Check library updates | Updates the shows exported to the Kodi library. |
 | Clean cookies files | Forgets the website session: you are signed in again at the next use. |
 | Quick setup | The first setup menu. |
+
+## Synchronize My List with iWant (3.8)
+Your My List and the watchlist of your iWant account can follow each other. *Tools > Synchronize My List with iWant* compares them:
+- if they are the same, nothing changes;
+- if they differ, you choose how to settle it: **merge** the two lists (nothing is removed), **replace My List on Kodi** by the iWant watchlist, or **replace the iWant watchlist** by your My List on Kodi (the two replacements ask for a confirmation that says how many titles are removed).
+
+Once a synchronization succeeded, what you add to or remove from My List in Kodi is sent to iWant too (setting *Keep the iWant watchlist up to date with My List*, [on]). Nothing is sent before that first synchronization. What you change on the website comes to Kodi at the next synchronization.
+
+Only shows, movies and documentaries are synchronized: iWant does not keep live channels or live events in its watchlist, and they are never added to or removed from it.
