@@ -41,3 +41,6 @@ Your My List and the watchlist of your iWant account can follow each other. *Too
 Once a synchronization succeeded, what you add to or remove from My List in Kodi is sent to iWant too (setting *Keep the iWant watchlist up to date with My List*, [on]). Nothing is sent before that first synchronization. What you change on the website comes to Kodi at the next synchronization.
 
 Only shows, movies and documentaries are synchronized: iWant does not keep live channels or live events in its watchlist, and they are never added to or removed from it. iWant also refuses some titles (answer *invalid asset*, seen for GMA shows): a message tells you, the title stays in My List of Kodi only and is not sent again for 30 days.
+
+## Cache
+(3.10) The lists are kept for a while so the menus open fast: **Live TV** 5 minutes (an event can start at any time), the rails of a collection 1 hour, the list of the website sections 6 hours, **Top Picks** 30 minutes. They are kept per country, so a change of country shows the right lists at once. The search, My List, the watchlist and the playback are never kept. *Tools* > *Reload Catalog Cache* empties them.

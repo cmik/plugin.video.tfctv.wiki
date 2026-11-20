@@ -16,6 +16,9 @@ The live channels are in the *Live TV* entry of the main menu (3.9+, together wi
 - If the country can't be detected from your network, the add-on falls back on the default list (the Philippines): set the country by hand in *Advanced* > *Location*.
 - Live channels are not added to My View History, nor resumed, nor sent to Trakt.
 
+## Skip intro and skip recap
+(3.10+) For some episodes iWant marks the intro, the recap and the credits. A *Skip Intro* or *Skip Recap* button then appears on the video for the length of that part: press OK on it to jump to its end. In the *Playback* settings you can make the add-on skip them by itself, or never. Each part is offered once per playback, and not at all when iWant gives no mark for the episode (most episodes have none). The credits mark only tells Up Next when to offer the next episode.
+
 ## Video quality
 In the *Advanced* settings, **Video quality**:
 - **Stream selection**: *Use the settings of inputstream.adaptive* (default), *Ask the quality when playback starts*, or *Choose in the player* (the stream selection of the player).

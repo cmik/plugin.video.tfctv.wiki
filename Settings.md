@@ -19,11 +19,11 @@ Defaults in brackets. The settings are in two pages, *General* and *Advanced*.
 - *Export path*, *Last nb episodes to export* [8], *Automatic update* [off], *Check schedule (minutes)* [60] (restart Kodi after a change).
 
 ## Advanced
-**Requests**: *HTTP request time out* [20 s], *Enable cache* [on], *Cache timeout* [240 min], *Display Tools* [off] (shows the Tools menu, see [Menus](Menus)).
+**Requests**: *HTTP request time out* [20 s], *Enable cache* [on], *Cache timeout* [240 min] (only for the user data the add-on asks the website for; the lists have their own durations, see [Menus](Menus#cache)), *Display Tools* [off] (shows the Tools menu, see [Menus](Menus)).
 
 **Location** (3.7): *Detect my country at each start* [on] and *Country code to use instead* [empty]. See [Catalog](Catalog#your-country).
 
-**Playback**: *Offer the next episode at the end* [on] (needs Up Next).
+**Playback**: *Offer the next episode at the end* [on] (needs Up Next; from 3.10 it is offered when the credits start, if iWant marks them), *Skip the intro* [Ask] and *Skip the recap* [Ask] (3.10): *Ask* shows a button on the video, *Skip automatically* jumps over it, *Do not skip* leaves it. See [Playback troubleshooting](Playback-troubleshooting#skip-intro-and-skip-recap).
 
 **Trakt**: *Scrobble what I watch to Trakt* [off], optional *client id* / *client secret* of your own application, *Connect to Trakt*, *Disconnect from Trakt*. See [Trakt](Trakt).
 
