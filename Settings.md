@@ -23,7 +23,7 @@ Defaults in brackets. The settings are in two pages, *General* and *Advanced*.
 
 **Location** (3.7): *Detect my country at each start* [on] and *Country code to use instead* [empty]. See [Catalog](Catalog#your-country).
 
-**Playback**: *Offer the next episode at the end* [on] (needs Up Next; from 3.10 it is offered when the credits start, if iWant marks them), *Skip the intro* [Ask] and *Skip the recap* [Ask] (3.10): *Ask* shows a button on the video, *Skip automatically* jumps over it, *Do not skip* leaves it. See [Playback troubleshooting](Playback-troubleshooting#skip-intro-and-skip-recap).
+**Playback**: *Offer the next episode at the end* [on] (needs Up Next; from 3.10 it is offered when the credits start, if iWant marks them), *Skip the intro* [Ask] and *Skip the recap* [Ask] (3.10): *Ask* shows a button on the video, *Skip automatically* jumps over it (from 3.11, an episode that starts at the beginning goes straight after its intro and its recap), *Do not skip* leaves it. A change of these settings is seen at the next playback (3.11; before, Kodi had to be restarted). See [Playback troubleshooting](Playback-troubleshooting#skip-intro-and-skip-recap).
 
 **Trakt**: *Scrobble what I watch to Trakt* [off], optional *client id* / *client secret* of your own application, *Connect to Trakt*, *Disconnect from Trakt*. See [Trakt](Trakt).
 

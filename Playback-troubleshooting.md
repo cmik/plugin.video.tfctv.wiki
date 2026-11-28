@@ -17,7 +17,7 @@ The live channels are in the *Live TV* entry of the main menu (3.9+, together wi
 - Live channels are not added to My View History, nor resumed, nor sent to Trakt.
 
 ## Skip intro and skip recap
-(3.10+) For some episodes iWant marks the intro, the recap and the credits. A *Skip Intro* or *Skip Recap* button then appears on the video for the length of that part: press OK on it to jump to its end. In the *Playback* settings you can make the add-on skip them by itself, or never. Each part is offered once per playback, and not at all when iWant gives no mark for the episode (most episodes have none). The credits mark only tells Up Next when to offer the next episode.
+(3.10+) For some episodes iWant marks the intro, the recap and the credits. A *Skip Intro* or *Skip Recap* button then appears on the video for the length of that part: press OK on it to jump to its end. In the *Playback* settings you can make the add-on skip them by itself, or never. With *Skip automatically* (3.11) an episode that starts at the beginning goes straight after its intro and its recap, with one notification; the very first moment of the episode can still show for a blink. An episode you can resume is left to Kodi's *Resume from* / *Play from beginning*, and the add-on then skips while it plays. Each part is offered once per playback, and not at all when iWant gives no mark for the episode (most episodes have none). The credits mark only tells Up Next when to offer the next episode.
 
 ## Video quality
 In the *Advanced* settings, **Video quality**:
